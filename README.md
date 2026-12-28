@@ -90,6 +90,5 @@ Community Cloud can hibernate apps and has shared resource limits. No public dep
 - [Demo script](docs/demo_script.md)
 - [Judge questions](docs/judge_questions.md)
 
-The challenge identifies the Coherent Data Set by MITRE as CC BY 4.0. The included demo rows are generated separately. Project source is MIT licensed.
 
 
