@@ -1,0 +1,15 @@
+work/
+runtime/
+outputs/
+data/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+.env
+*.duckdb
+*.duckdb.wal
+.streamlit/secrets.toml
+.idea/
+.vscode/
